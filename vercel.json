@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    { "source": "/book.html",      "destination": "https://yyokai-ink.github.io/book.html",      "permanent": false },
+    { "source": "/school.html",    "destination": "https://yyokai-ink.github.io/school.html",    "permanent": false },
+    { "source": "/academy.html",   "destination": "https://yyokai-ink.github.io/academy.html",   "permanent": false },
+    { "source": "/portfolio.html", "destination": "https://yyokai-ink.github.io/portfolio.html", "permanent": false },
+    { "source": "/zapys",          "destination": "https://yyokai-ink.github.io/book.html",      "permanent": false },
+    { "source": "/navchannya",     "destination": "https://yyokai-ink.github.io/school.html",    "permanent": false }
+  ]
+}
